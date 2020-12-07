@@ -1,10 +1,10 @@
 A container called "dict" in python and "hash" in other languages.
 
-For a list, you can do the following:
-`>>> things = ['a', 'b', 'c', 'd']`
-`>>> print(things[1])`
-`b`
-`>>> things[1] = 'z'`
+For a list, you can do the following:  
+`>>> things = ['a', 'b', 'c', 'd']`  
+`>>> print(things[1])`  
+`b`  
+`>>> things[1] = 'z'`  
 `>>> print(things[1])`
 `z`
 `>>> things`
