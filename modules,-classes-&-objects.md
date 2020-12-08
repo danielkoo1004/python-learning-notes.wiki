@@ -47,7 +47,7 @@ So what happened?
 5. It sets up variables within the object
 6. python allocates the object on to the variable defined `thing`
 
-Think about how you can get "Y" from "X" for dict, method and class.
+Think about how you can get "Y" from "X" for dict, method and class.  
 Check **Object oriented programing** in the web and learn more about it.
 
 
